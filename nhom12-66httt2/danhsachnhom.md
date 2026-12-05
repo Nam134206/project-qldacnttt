@@ -2,7 +2,7 @@
 
 ## 1. Thông Tin Chung
 
-- **Tên nhóm:** [Điền tên nhóm theo định dạng: `<ten-nhom>-<ten-lop>`, ví dụ: `nhom12-66HTTT2`]
+- **Tên nhóm:** [`nhom12-66HTTT2`]
 - **Tên lớp học phần:** [66HTTT2]
 - **Tên đề tài / dự án:** [Xây dựng hệ thống AI Agent tư vấn và tìm JOB thông minh cho sinh viên mới ra trường]
 - **Giảng viên hướng dẫn:** [Đỗ Oanh Cường]
@@ -17,7 +17,7 @@
 | 2 | Lê Thu Hòa | [2451160777] | [66HTTT2] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | hoathu2309@gmail.com |
 | 3 | Vũ Hải Đường | [2451160766] | [66HTTT2] | Thành viên (QA) | QA: Lập kế hoạch và kịch bản kiểm thử, kiểm thử sản phẩm demo, quản lý chất lượng tài liệu hồ sơ và nghiệm thu bàn giao | 100% | vuhaiduong1411006@gmail.com |
 | 4 | Trần Công Hoan | [2451160779] | [66HTTT2] | Thành viên (TL) | TL: Thiết kế kiến trúc hệ thống, lựa chọn công nghệ, ước lượng công việc kỹ thuật cho WBS, quản lý rủi ro kỹ thuật và review mã nguồn | 100% | conghoan.142023@gmail.com |
-| 5 | Phạm Việt Hoàng | [2451160782] | [66HTTT2] | Thành viên (Dev) | Dev: Lập trình các chức năng Backend/Frontend, thiết lập CSDL, ước lượng chi phí kỹ thuật và xây dựng demo sản phẩm | 100% | c@student.edu.vn |
+| 5 | Phạm Việt Hoàng | [2451160782] | [66HTTT2] | Thành viên (Dev) | Dev: Lập trình các chức năng Backend/Frontend, thiết lập CSDL, ước lượng chi phí kỹ thuật và xây dựng demo sản phẩm | 100% | viethoang1062@gmail.com |
 ---
 
 ## 3. Cấu Trúc Thư Mục Và Danh Mục Bàn Giao (Deliverables)
