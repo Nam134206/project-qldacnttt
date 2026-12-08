@@ -2,10 +2,11 @@
 
 ## 1. Thông Tin Chung
 
-- **Tên nhóm:** [`nhom12-66HTTT2`]
-- **Tên lớp học phần:** [66HTTT2]
-- **Tên đề tài / dự án:** [Xây dựng hệ thống AI Agent tư vấn và tìm JOB thông minh cho sinh viên mới ra trường]
-- **Giảng viên hướng dẫn:** [Đỗ Oanh Cường]
+- **Tên nhóm:** `nhom12-66httt2`
+- **Tên lớp học phần:** `66HTTT2` — Quản Lý Dự Án Công Nghệ Thông Tin
+- **Tên đề tài / dự án:** Xây dựng hệ thống AI Agent tư vấn và tìm JOB thông minh cho sinh viên mới ra trường
+- **Giảng viên hướng dẫn:** Đỗ Oanh Cường
+- **Nhánh làm việc trên kho Fork:** `nhom12-66httt2`
 
 ---
 
@@ -13,27 +14,46 @@
 
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
-| 1 | Phạm Văn Nam | [2451160813] | [66HTTT2] | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | namp90541@gmail.com |
-| 2 | Lê Thu Hòa | [2451160777] | [66HTTT2] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | hoathu2309@gmail.com |
-| 3 | Vũ Hải Đường | [2451160766] | [66HTTT2] | Thành viên (QA) | QA: Lập kế hoạch và kịch bản kiểm thử, kiểm thử sản phẩm demo, quản lý chất lượng tài liệu hồ sơ và nghiệm thu bàn giao | 100% | vuhaiduong1411006@gmail.com |
-| 4 | Trần Công Hoan | [2451160779] | [66HTTT2] | Thành viên (TL) | TL: Thiết kế kiến trúc hệ thống, lựa chọn công nghệ, ước lượng công việc kỹ thuật cho WBS, quản lý rủi ro kỹ thuật và review mã nguồn | 100% | conghoan.142023@gmail.com |
-| 5 | Phạm Việt Hoàng | [2451160782] | [66HTTT2] | Thành viên (Dev) | Dev: Lập trình các chức năng Backend/Frontend, thiết lập CSDL, ước lượng chi phí kỹ thuật và xây dựng demo sản phẩm | 100% | viethoang1062@gmail.com |
+| 1 | Phạm Văn Nam | 2451160813 | 66HTTT2 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | namp90541@gmail.com |
+| 2 | Lê Thu Hòa | 2451160777 | 66HTTT2 | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | hoathu2309@gmail.com |
+| 3 | Vũ Hải Đường | 2451160766 | 66HTTT2 | Thành viên (QA) | Lập kế hoạch và kịch bản kiểm thử, kiểm thử sản phẩm demo, quản lý chất lượng tài liệu hồ sơ và nghiệm thu bàn giao | 100% | vuhaiduong1411006@gmail.com |
+| 4 | Trần Công Hoan | 2451160779 | 66HTTT2 | Thành viên (TL) | Thiết kế kiến trúc hệ thống, lựa chọn công nghệ, ước lượng công việc kỹ thuật cho WBS, quản lý rủi ro kỹ thuật và review mã nguồn | 100% | conghoan.142023@gmail.com |
+| 5 | Phạm Việt Hoàng | 2451160782 | 66HTTT2 | Thành viên (Dev) | Lập trình các chức năng Backend/Frontend, thiết lập CSDL, ước lượng chi phí kỹ thuật và xây dựng demo sản phẩm | 100% | viethoang1062@gmail.com |
+
+### Phân công thực hiện Nhiệm vụ 01 (`01-pham-vi-du-an`)
+
+| STT | Tệp tài liệu | Nội dung phụ trách | Thành viên chịu trách nhiệm chính | Vai trò |
+| :-: | :--- | :--- | :--- | :-: |
+| 1 | `01_tong_quan_va_muc_tieu.md` | Tổng quan đề tài NCKH, mục tiêu SMART, sản phẩm cốt lõi, Stakeholders | Phạm Văn Nam (2451160813) | PM |
+| 2 | `02_tuyen_bo_pham_vi.md` | Tuyên bố phạm vi, Deliverables, Acceptance Criteria, In/Out-of-Scope, giả định & ràng buộc | Lê Thu Hòa (2451160777) | BA |
+| 3 | `03_wbs_phan_ra_cong_viec.md` | Cây phân rã công việc WBS 3 cấp (20 gói công việc) và Từ điển WBS | Trần Công Hoan (2451160779) | TL |
+| 4 | `04_raci_va_kiem_soat_pham_vi.md` | Ma trận RACI ánh xạ WBS, tiêu chí kiểm soát chất lượng & nghiệm thu phạm vi | Vũ Hải Đường (2451160766) | QA |
+| 5 | `05_kiem_soat_thay_doi_pham_vi.md` | Quy trình kiểm soát thay đổi phạm vi (Change Request), đánh giá tác động kỹ thuật/chi phí & nhật ký thay đổi | Phạm Việt Hoàng (2451160782) | Dev |
+
 ---
 
 ## 3. Cấu Trúc Thư Mục Và Danh Mục Bàn Giao (Deliverables)
 
-Toàn bộ hồ sơ quản lý dự án và mã nguồn (nếu có) phải được đặt trong thư mục nhóm theo cấu trúc khuyến nghị:
+Toàn bộ hồ sơ quản lý dự án và mã nguồn được đặt trong thư mục nhóm `nhom12-66httt2/` theo cấu trúc chuẩn của học phần:
 
 ```text
-<ten-nhom>-<ten-lop>/
-├── danhsachnhom.md              # Tệp tin thông tin nhóm này
-├── README.md                    # (Tùy chọn) Tổng quan dự án và hướng dẫn xem tài liệu/chạy demo
-├── docs/                        # Hồ sơ quản lý dự án và báo cáo đồ án
-│   ├── 01_project_charter/      # Tôn chỉ dự án, tuyên bố phạm vi
-│   ├── 02_ke_hoach/             # WBS, biểu đồ Gantt (.mpp/.xlsx), kế hoạch chi phí và nhân lực
-│   ├── 03_giam_sat_rui_ro/      # Sổ đăng ký rủi ro, biên bản họp, báo cáo tiến độ
-│   └── baocao_doan.pdf          # Báo cáo tổng kết đồ án
-└── src/                         # (Nếu có) Mã nguồn sản phẩm / prototype minh họa
+nhom12-66httt2/
+├── danhsachnhom.md                         # Thông tin thành viên, vai trò và phân công nhiệm vụ
+├── README.md                               # Tổng quan dự án và hướng dẫn xem tài liệu
+├── projects/                               # Ngăn chứa các dự án trong học phần
+│   └── 01-nckh/                            # Dự án 01: Đề tài NCKH của nhóm
+│       └── 01-pham-vi-du-an/               # Hồ sơ Nhiệm vụ 01: Xác định phạm vi dự án
+│           ├── 01_tong_quan_va_muc_tieu.md
+│           ├── 02_tuyen_bo_pham_vi.md
+│           ├── 03_wbs_phan_ra_cong_viec.md
+│           ├── 04_raci_va_kiem_soat_pham_vi.md
+│           └── 05_kiem_soat_thay_doi_pham_vi.md
+├── docs/                                   # Hồ sơ quản lý dự án bổ sung & báo cáo tổng kết
+│   ├── 01_project_charter/
+│   ├── 02_ke_hoach/
+│   ├── 03_giam_sat_rui_ro/
+│   └── baocao_doan.pdf
+└── src/                                    # Mã nguồn sản phẩm MVP AI Agent (dự kiến triển khai ở các giai đoạn sau)
     ├── backend/
     ├── frontend/
     └── database/
@@ -41,15 +61,15 @@ Toàn bộ hồ sơ quản lý dự án và mã nguồn (nếu có) phải đư�
 
 ---
 
-## 4. Hướng Dẫn Mở Tài Liệu Và Thực Thi Mã Nguồn (Nếu Có)
+## 4. Hướng Dẫn Mở Tài Liệu Và Thực Thi Mã Nguồn (Dự Kiến)
 
 ### 4.1. Công cụ và môi trường yêu cầu
-- Công cụ quản lý dự án: [Ví dụ: Microsoft Project, Excel, Jira, Trello, Draw.io]
-- Hệ điều hành (nếu có mã nguồn): [Ví dụ: Windows 10/11, Ubuntu 22.04]
-- Nền tảng thực thi (nếu có mã nguồn): [Ví dụ: Node.js >= 18.x, Python >= 3.10, JDK >= 17]
-- Cơ sở dữ liệu (nếu có mã nguồn): [Ví dụ: PostgreSQL 15, MySQL 8.0, MongoDB 6.0]
+- **Công cụ quản lý dự án & soạn thảo tài liệu:** Git / GitHub, Markdown (VS Code / Obsidian), Mermaid, Draw.io, Microsoft Excel / Project.
+- **Hệ điều hành mục tiêu:** Windows 10/11 hoặc Ubuntu 22.04 LTS.
+- **Nền tảng thực thi (dự kiến cho MVP):** Python 3.11+ (FastAPI, LangGraph/LangChain), Node.js 20 LTS (React/Next.js + TypeScript).
+- **Cơ sở dữ liệu & hạ tầng AI (dự kiến):** PostgreSQL 16 kèm `pgvector` (hoặc Qdrant/Chroma cho Vector Store), LLM API / Local Embedding model.
 
-### 4.2. Các bước cài đặt và khởi chạy
-1. Bước 1: Thiết lập cấu hình môi trường (sao chép tệp cấu hình mẫu và điền tham số).
-2. Bước 2: Cài đặt các gói phụ thuộc.
-3. Bước 3: Khởi chạy ứng dụng hoặc mở tệp kế hoạch dự án tương ứng.
+### 4.2. Các bước xem tài liệu và khởi chạy
+1. **Bước 1 (Xem tài liệu Nhiệm vụ 01):** Mở trực tiếp các tệp Markdown trong `nhom12-66httt2/projects/01-nckh/01-pham-vi-du-an/` trên GitHub hoặc trình xem Markdown có hỗ trợ bảng và sơ đồ Mermaid.
+2. **Bước 2 (Đồng bộ nhánh nhóm trước khi làm việc):** Chạy `git checkout nhom12-66httt2 && git pull origin nhom12-66httt2`.
+3. **Bước 3 (Triển khai mã nguồn ở các giai đoạn tiếp theo):** Thiết lập biến môi trường `.env` cục bộ, cài đặt dependencies cho `backend/` và `frontend/`, sau đó khởi chạy dịch vụ demo theo hướng dẫn trong `README.md`.
