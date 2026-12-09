@@ -30,6 +30,16 @@
 | 4 | `04_raci_va_kiem_soat_pham_vi.md` | Ma trận RACI ánh xạ WBS, tiêu chí kiểm soát chất lượng & nghiệm thu phạm vi | Vũ Hải Đường (2451160766) | QA |
 | 5 | `05_kiem_soat_thay_doi_pham_vi.md` | Quy trình kiểm soát thay đổi phạm vi (Change Request), đánh giá tác động kỹ thuật/chi phí & nhật ký thay đổi | Phạm Việt Hoàng (2451160782) | Dev |
 
+### Phân công thực hiện Nhiệm vụ 03 (`03-uoc-luong-nguon-luc`)
+
+| STT | Tệp tài liệu | Nội dung phụ trách | Thành viên chịu trách nhiệm chính | Vai trò |
+| :-: | :--- | :--- | :--- | :-: |
+| 1 | `01_co_cau_va_nang_luc_nguon_luc.md` | Cơ cấu phân rã nguồn lực RBS 4 nhóm, Ma trận kỹ năng (Skill Matrix), Quỹ giờ khả dụng (`Available Hours`) & Hạ tầng hiện có | Lê Thu Hòa (2451160777) | BA |
+| 2 | `02_bang_uoc_luong_pert_wbs.md` | Ước lượng Bottom-Up + PERT 3 điểm (`O, M, P, E, sigma`) cho 100% 20 gói WBS Cấp 3, công việc ẩn & Quỹ dự phòng 15% | Trần Công Hoan (2451160779) | TL |
+| 3 | `03_danh_gia_va_can_bang_nguon_luc.md` | Đánh giá Utilization (%), Skill Gap, SPOF, khả thi hạ tầng/dữ liệu, Cân bằng tải Trước–Sau & Đồng bộ GitHub Projects | Phạm Văn Nam (2451160813) | PM |
+| 4 | `04_checklist_kiem_tra_uoc_luong.md` | Tự kiểm tra (Self-Audit) 15 tiêu chí Checklist (`C01`–`C15`) kèm minh chứng đối chiếu & kiểm soát kỷ luật Git | Vũ Hải Đường (2451160766) | QA |
+| 5 | `05_du_toan_chi_phi_va_ha_tang.md` | Định lượng tài nguyên phi nhân sự (GPU, Hosting, LLM Token Budget, Dữ liệu NCKH), Dự toán ngân sách & Phương án dự phòng 0đ | Phạm Việt Hoàng (2451160782) | Dev |
+
 ---
 
 ## 3. Cấu Trúc Thư Mục Và Danh Mục Bàn Giao (Deliverables)
@@ -42,12 +52,19 @@ nhom12-66httt2/
 ├── README.md                               # Tổng quan dự án và hướng dẫn xem tài liệu
 ├── projects/                               # Ngăn chứa các dự án trong học phần
 │   └── 01-nckh/                            # Dự án 01: Đề tài NCKH của nhóm
-│       └── 01-pham-vi-du-an/               # Hồ sơ Nhiệm vụ 01: Xác định phạm vi dự án
-│           ├── 01_tong_quan_va_muc_tieu.md
-│           ├── 02_tuyen_bo_pham_vi.md
-│           ├── 03_wbs_phan_ra_cong_viec.md
-│           ├── 04_raci_va_kiem_soat_pham_vi.md
-│           └── 05_kiem_soat_thay_doi_pham_vi.md
+│       ├── 01-pham-vi-du-an/               # Hồ sơ Nhiệm vụ 01: Xác định phạm vi dự án
+│       │   ├── 01_tong_quan_va_muc_tieu.md
+│       │   ├── 02_tuyen_bo_pham_vi.md
+│       │   ├── 03_wbs_phan_ra_cong_viec.md
+│       │   ├── 04_raci_va_kiem_soat_pham_vi.md
+│       │   └── 05_kiem_soat_thay_doi_pham_vi.md
+│       ├── 02-github-projects/             # Hồ sơ Nhiệm vụ 02: Thiết lập GitHub Projects & Issues
+│       └── 03-uoc-luong-nguon-luc/         # Hồ sơ Nhiệm vụ 03: Ước lượng và Đánh giá nguồn lực
+│           ├── 01_co_cau_va_nang_luc_nguon_luc.md
+│           ├── 02_bang_uoc_luong_pert_wbs.md
+│           ├── 03_danh_gia_va_can_bang_nguon_luc.md
+│           ├── 04_checklist_kiem_tra_uoc_luong.md
+│           └── 05_du_toan_chi_phi_va_ha_tang.md
 ├── docs/                                   # Hồ sơ quản lý dự án bổ sung & báo cáo tổng kết
 │   ├── 01_project_charter/
 │   ├── 02_ke_hoach/
