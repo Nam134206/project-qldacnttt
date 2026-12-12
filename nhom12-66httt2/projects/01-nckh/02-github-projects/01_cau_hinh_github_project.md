@@ -12,7 +12,7 @@
 
 - **Kho lưu trữ Fork của nhóm:** `https://github.com/Nam134206/project-qldacnttt`
 - **Tab Issues của kho Fork:** `https://github.com/Nam134206/project-qldacnttt/issues`
-- **GitHub Project (Public):** `[QLDACNTT] nhom12-66httt2 - Xây dựng hệ thống AI Agent tư vấn và tìm JOB thông minh cho sinh viên mới ra trường`
+- **GitHub Project (Public):** `https://github.com/users/Nam134206/projects/7`
 - **Quyền truy cập:** Chế độ **Public**; 5/5 thành viên có quyền **Write**.
 
 ---
