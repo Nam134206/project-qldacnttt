@@ -140,7 +140,7 @@ Nhằm triệt tiêu toàn bộ điểm quá tải (`> 100%`) và kéo mức s�
 
 ### 4.4. Bảng Dữ Liệu Đồng Bộ `Estimate` & `Start/Target Date` Lên GitHub Projects
 
-> **Lưu ý kiểm định hiện trạng kho lưu trữ (`09/12/2026`):** Qua kiểm tra API kho Fork `Nam134206/project-qldacnttt`, thuộc tính `has_issues` hiện đang tắt (`false`) và thư mục `02-github-projects/` chưa có tệp cấu hình cục bộ. Nhóm trưởng (PM) có trách nhiệm bật tính năng **Issues** trong *Settings -> Features* của kho Fork, khởi tạo/cập nhật đúng **20 Issues** và **04 Milestones** trên **GitHub Projects** theo bảng thông số chuẩn hóa dưới đây để hoàn tất đồng bộ `C13`:
+> **Xác nhận hiện trạng kho lưu trữ:** Kho Fork `Nam134206/project-qldacnttt` đã bật tính năng **Issues**, có 20 Issue WBS tương ứng 20 gói công việc Cấp 3 và đã đồng bộ trường `Estimate`, `Start Date`, `Target Date`, Milestone cùng assignee lên GitHub Projects theo bảng thông số chuẩn hóa dưới đây.
 
 | `#Issue` | Mã WBS | Tiêu đề Issue trên GitHub Projects | Milestone | `Assignees` (Chính + Backup) | `Start Date` | `Target Date` | `Estimate` (`E` PERT) |
 | :---: | :---: | :--- | :---: | :--- | :---: | :---: | :---: |

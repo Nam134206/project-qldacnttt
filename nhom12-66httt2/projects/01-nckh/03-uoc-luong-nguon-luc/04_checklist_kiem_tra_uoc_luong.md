@@ -14,7 +14,7 @@
 
 Bảng dưới đây ghi nhận kết quả kiểm định chéo độc lập của **QA** đối với toàn bộ bộ hồ sơ `03-uoc-luong-nguon-luc/` (`01`, `02`, `03`, `05`) và hiện trạng kho GitHub nhóm `nhom12-66httt2`.
 - Các mục đã có đủ bằng chứng trong tài liệu được đánh dấu `[x]`.
-- Các mục phụ thuộc thao tác thực thi trực tiếp trên giao diện GitHub / terminal cá nhân của từng thành viên (`C13`, `C14`) được ghi nhận trung thực trạng thái `[ ]` *(Chờ hoàn tất thao tác đồng bộ & push)* kèm điều kiện đóng tiêu chí để PM/QA đánh dấu `[x]` ngay sau khi 5/5 thành viên đẩy commit cuối.
+- Các mục phụ thuộc thao tác trực tiếp trên giao diện GitHub / terminal cá nhân của từng thành viên (`C13`, `C14`) đã được xác nhận đã hoàn tất và đánh dấu `[x]` sau khi đồng bộ 20 Issues/Fields và đủ 5/5 thành viên đẩy commit `[task03]`.
 
 ---
 
@@ -55,18 +55,18 @@ Bảng dưới đây ghi nhận kết quả kiểm định chéo độc lập c�
 
 ### Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git
 
-- [ ] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
-  - **Minh chứng / Hành động cần đóng:** Tại thời điểm rà soát (`09/12/2026`), kho Fork `Nam134206/project-qldacnttt` đang tắt `has_issues` (`false`) và thư mục `02-github-projects/` chưa có tệp đồng bộ. Bảng thông số chuẩn 20 Issues (`#01`–`#20`) đã sẵn sàng tại `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.4); PM cần bật **Issues**, đồng bộ đủ 20 Issues/Dates/Estimates lên GitHub Projects và lưu minh chứng vào `02-github-projects/` trước khi đánh dấu `[x]`.
-- [ ] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
-  - **Minh chứng / Hành động cần đóng:** Đã phân công rõ 05 tệp độc lập cho 05 thành viên (`danhsachnhom.md`). Tiêu chí này sẽ chuyển sang `[x]` ngay sau khi đủ 05 thành viên (`Nam`, `Hòa`, `Hoan`, `Đường`, `Hoàng`) thực hiện `git commit` chứa `[task03]` bằng email cá nhân và `git push origin nhom12-66httt2`.
+- [x] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
+  - **Minh chứng / Vị trí đối chiếu:** Kho Fork `Nam134206/project-qldacnttt` đã bật Issues và có 20 Issue WBS tương ứng; bảng 20 dòng `Estimate`, `Start Date`, `Target Date` tại `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.4) khớp với kết quả PERT `E = 880.0h` và GitHub Project có đủ các trường đồng bộ.
+- [x] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
+  - **Minh chứng / Vị trí đối chiếu:** Đã đủ 5/5 thành viên có commit mang mã `[task03]` trên nhánh `nhom12-66httt2`: Lê Thu Hòa (`15d6176`), Trần Công Hoan (`a177fe0`), Phạm Văn Nam (`145dbc5`), Phạm Việt Hoàng (`7c5f860`) và Vũ Hải Đường (`4ce2625`); tất cả commit đều từ email GitHub cá nhân tương ứng.
 - [x] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
-  - **Minh chứng / Vị trí đối chiếu:** Toàn bộ tệp mới nằm gọn trong `nhom12-66httt2/projects/01-nckh/03-uoc-luong-nguon-luc/` trên nhánh `nhom12-66httt2`; không có thay đổi nào ở tệp gốc kho lưu trữ (`git status` sạch ngoài phạm vi thư mục nhóm). *(Lưu ý cho PM: kiểm tra/xử lý tệp `Bao_Cao_Task01_Pham_Vi_Du_An.pptx` đang untracked ở `01-pham-vi-du-an/` trước khi push tổng.)*
+  - **Minh chứng / Vị trí đối chiếu:** Toàn bộ tệp mới nằm gọn trong `nhom12-66httt2/projects/01-nckh/03-uoc-luong-nguon-luc/` trên nhánh `nhom12-66httt2`; không có thay đổi nào ở tệp gốc kho lưu trữ (`git status` sạch ngoài phạm vi thư mục nhóm).
 
 ---
 
 ## 3. Kết Luận Nghiệm Thu Nội Bộ (QA Sign-Off)
 
-- **Đạt chuẩn nội dung chuyên môn (13/15 tiêu chí hoàn tất ngay trên hồ sơ):** Bộ tài liệu Task 03 đạt mức độ nhất quán toán học 100% ($\sum E = 880.0\text{h}$, Quỹ dự phòng $15\% = 132.0\text{h}$, Capacity $= 1.142,10\text{h}$, Utilization sau cân bằng $74.6\% - 78.8\%$, Spread $4.2\%$, Ngân sách trực tiếp $782.000\text{ VNĐ} \le 1.000.000\text{ VNĐ}$).
-- **Điều kiện hoàn tất 15/15 tiêu chí trước khi nộp GVHD:**
-  1. Đủ **05/05 thành viên** hoàn tất `commit [task03]` và `push` lên nhánh `nhom12-66httt2` (`C14`).
-  2. **PM (Phạm Văn Nam)** bật Issues trên repo Fork và cập nhật đồng bộ 20 Issues lên GitHub Projects theo bảng Mục 4.4 của tệp `03`, sau đó cập nhật trạng thái `C13` và `C14` thành `[x]`.
+- **Đạt chuẩn đầy đủ 15/15 tiêu chí:** Bộ tài liệu Task 03 đạt mức độ nhất quán toán học 100% ($\sum E = 880.0\text{h}$, Quỹ dự phòng $15\% = 132.0\text{h}$, Capacity $= 1.142,10\text{h}$, Utilization sau cân bằng $74.6\% - 78.8\%$, Spread $4.2\%$, Ngân sách trực tiếp $782.000\text{ VNĐ} \le 1.000.000\text{ VNĐ}$).
+- **Xác nhận hoàn tất:**
+  1. Đã đủ **05/05 thành viên** có `commit [task03]` và đã `push` lên nhánh `nhom12-66httt2` (`C14`).
+  2. GitHub Issues và GitHub Projects đã được đồng bộ với 20 gói WBS, `Estimate`, `Start Date` và `Target Date` theo bảng Mục 4.4 của tệp `03` (`C13`).
