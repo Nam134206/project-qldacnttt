@@ -3,6 +3,18 @@
 ## (a) Thống kê tải công việc theo từng thành viên
 
 ## (b) Báo cáo kết quả mô phỏng vòng đời tối thiểu 02 Issue (`#42`, `#43`)
+1. **Issue [#42 — `[WBS-1.1.1] Lập Project Charter, mục tiêu SMART và Stakeholder`](https://github.com/Nam134206/project-qldacnttt/issues/42):**
+   - **Bước 1 (Nhận việc):** `Nam134206` chuyển `Todo` → `In Progress` và bình luận xác nhận bắt đầu từ `01/12/2026`.
+   - **Bước 2 (Liên kết Commit):** Commit `50724d8` (`01_tong_quan_va_muc_tieu.md`, `danhsachnhom.md`) và commit Task 02 gắn `(Refs #42)`.
+   - **Bước 3 (Kiểm duyệt):** Chuyển `In Review`, đính kèm minh chứng; PM tích chọn `[x]` 3/3 tiêu chí Acceptance Criteria và bình luận phê duyệt.
+   - **Bước 4 (Đóng hoàn tất):** Chuyển Project Status → `Done` và đóng Issue (`Closed`).
+
+2. **Issue [#43 — `[WBS-1.1.3] Xác định phạm vi, WBS 3 cấp, RACI và quy trình kiểm soát thay đổi`](https://github.com/Nam134206/project-qldacnttt/issues/43):**
+   - **Bước 1 (Nhận việc):** `Nam134206` chuyển `Todo` → `In Progress` và bình luận xác nhận bắt đầu từ `05/12/2026`.
+   - **Bước 2 (Liên kết Commit):** Bộ 4 commits Task 01 (`60c5475`, `f8f0ea7`, `316033f`, `960de72`) và commit Task 02 gắn `(Refs #43)`.
+   - **Bước 3 (Kiểm duyệt):** Chuyển `In Review`; PM tích chọn `[x]` 3/3 tiêu chí Acceptance Criteria và bình luận phê duyệt.
+   - **Bước 4 (Đóng hoàn tất):** Chuyển Project Status → `Done` và đóng Issue (`Closed`).
+
 
 ## (c) Báo cáo xử lý tình huống Change Request `[CR-01]`
 - **Issue tham chiếu:** [#41 — `[CR-01] Bổ sung tính năng đọc CV dạng ảnh chụp/scan bằng OCR nâng cao`](https://github.com/Nam134206/project-qldacnttt/issues/41)
