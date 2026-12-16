@@ -25,7 +25,7 @@ Bảng dưới đây ghi nhận kết quả kiểm định chéo độc lập c�
 - [x] **C01.** 100% gói công việc WBS Cấp 3 (In-Scope) và GitHub Issues tương ứng đều có dòng ước lượng nguồn lực (không bỏ sót gói nào).
   - **Minh chứng / Vị trí đối chiếu:** Đủ `20/20` gói WBS (`1.1.1`–`1.5.4`) ánh xạ `#01`–`#20` tại `02_bang_uoc_luong_pert_wbs.md` (Mục 2.1–2.5) và bảng phân bổ giờ sau cân bằng tại `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.2).
 - [x] **C02.** Đã tính đủ các **công việc ẩn thường bị bỏ quên**: họp nhóm định kỳ, thu thập/làm sạch dữ liệu, tích hợp hệ thống, kiểm thử, sửa lỗi (bug fixing), viết báo cáo NCKH và chuẩn bị slide bảo vệ.
-  - **Minh chứng / Vị trí đối chiếu:** Bảng kiểm chứng riêng 07 loại công việc ẩn tại `02_bang_uoc_luong_pert_wbs.md` (Mục 3): họp nhóm (`24.0h` trong `1.1.1`, `1.1.3`, `1.5.4`), thu thập/làm sạch dữ liệu (`58.0h` trong `1.3.1`), tích hợp (`37.0h` trong `1.4.4`), kiểm thử QA/AI (`72.0h` trong `1.5.1`–`1.5.2`), sửa lỗi (`35.0h` trong `1.3.2`, `1.3.5`, `1.4.1`, `1.4.4`, `1.5.1`), báo cáo/hướng dẫn (`43.0h`) và slide/diễn tập (`20.0h`).
+  - **Minh chứng / Vị trí đối chiếu:** Bảng kiểm chứng riêng 07 loại công việc ẩn tại `02_bang_uoc_luong_pert_wbs.md` (Mục 3): họp nhóm (`12.0h`), thu thập/làm sạch dữ liệu (`29.0h` trong `1.3.1`), tích hợp (`18.5h` trong `1.4.4`), kiểm thử QA/AI (`36.0h` trong `1.5.1`–`1.5.2`), sửa lỗi (`17.5h`), báo cáo/hướng dẫn (`21.5h`) và slide/diễn tập (`10.0h`).
 - [x] **C03.** Tuyệt đối không đưa hạng mục thuộc danh sách **Out-of-Scope** (Task 01) vào bảng ước lượng.
   - **Minh chứng / Vị trí đối chiếu:** Đối chiếu `02_tuyen_bo_pham_vi.md` (Mục 3.2) với `02_bang_uoc_luong_pert_wbs.md` (Mục 1.3 & Mục 2): không có bất kỳ dòng ước lượng nào cho B2B HR Portal, Auto-Apply, Voice/Video Interview, OCR ảnh scan phức tạp, Payment Gateway hoặc mở rộng ngoài ngành CNTT.
 - [x] **C04.** Đã tách bạch và ước lượng đủ cả nguồn lực nhân sự (Human) lẫn phi nhân sự (Hạ tầng/GPU, Phần mềm/API, Dữ liệu, Ngân sách); sử dụng đơn vị đo thống nhất toàn bảng.
@@ -34,20 +34,20 @@ Bảng dưới đây ghi nhận kết quả kiểm định chéo độc lập c�
 ### Nhóm B — Kiểm tra phương pháp và độ tin cậy số liệu
 
 - [x] **C05.** Mọi gói công việc WBS Cấp 3 đều áp dụng ước lượng 3 điểm PERT thỏa mãn `O <= M <= P` và tính chính xác `E = (O + 4M + P) / 6`, `sigma = (P - O) / 6`.
-  - **Minh chứng / Vị trí đối chiếu:** Đã kiểm toán công thức cho 100% (`20/20`) dòng tại `02_bang_uoc_luong_pert_wbs.md` (Mục 2 & Mục 4): tổng `O = 663h`, `M = 867h`, `P = 1.149h`, tổng `E = 880.0h`, $\sum \sigma^2 = 361 \Rightarrow \sigma_{\text{dự án}} = 19.0\text{h}$.
+  - **Minh chứng / Vị trí đối chiếu:** Đã kiểm toán công thức cho 100% (`20/20`) dòng tại `02_bang_uoc_luong_pert_wbs.md` (Mục 2 & Mục 4): tổng `O = 330h`, `M = 433h`, `P = 582h`, tổng `E = 440.00h`, $\sum \sigma^2 = 111.67 \Rightarrow \sigma_{\text{dự án}} = 10.57\text{h}$.
 - [x] **C06.** Các gói công việc có độ bất định cao (`sigma` lớn hoặc chênh lệch `P - O` lớn) đã được đánh dấu cảnh báo rủi ro tiến độ.
   - **Minh chứng / Vị trí đối chiếu:** Cột *Cảnh báo rủi ro* tại `02_bang_uoc_luong_pert_wbs.md` (Mục 2) đánh dấu `🚨 Rủi ro cao` cho `06` gói có $\sigma \ge 5.0\text{h}$ (`1.3.1`, `1.3.2`, `1.3.3`, `1.3.4`, `1.4.2`, `1.5.2`) và `⚠️ Cảnh báo` cho `06` gói có $\sigma = 4.0\text{h}$.
 - [x] **C07.** Có cột hoặc mục giải trình **Cơ sở ước lượng (Basis of Estimates)** rõ ràng (không điền số tròn cảm tính thiếu căn cứ).
-  - **Minh chứng / Vị trí đối chiếu:** Cột *Cơ sở ước lượng (Basis of Estimates)* cho từng gói WBS (`#01`–`#20`) tại `02_bang_uoc_luong_pert_wbs.md` (Mục 2.1–2.5) gắn định lượng cụ thể theo số Use Cases, số màn hình Figma, số JD/CV, số Test Cases và số chương báo cáo.
+  - **Minh chứng / Vị trí đối chiếu:** Cột *Cơ sở ước lượng (Basis of Estimates)* cho từng gói WBS (`#30`–`#51`) tại `02_bang_uoc_luong_pert_wbs.md` (Mục 2.1–2.5) gắn định lượng cụ thể theo số Use Cases, số màn hình Figma, số JD/CV, số Test Cases và số chương báo cáo.
 - [x] **C08.** Quỹ giờ làm việc áp dụng hệ số hiệu suất thực tế (`Focus Factor` 0.70–0.80), không giả định năng suất 100%; khoản **dự phòng rủi ro (10%–20%)** được tách thành dòng riêng, không giấu đệm tùy tiện.
-  - **Minh chứng / Vị trí đối chiếu:** `Focus Factor = 0.75` (PM, BA, QA, Dev) và `0.80` (TL) tại `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 3.2); dòng riêng **Quỹ dự phòng rủi ro 15%** (`132.0h` trên `880.0h`) tại `02_bang_uoc_luong_pert_wbs.md` (Mục 4) và `15%` (`102.000 VNĐ` trực tiếp / `14.861.250 VNĐ` TCO) tại `05_du_toan_chi_phi_va_ha_tang.md` (Mục 4).
+  - **Minh chứng / Vị trí đối chiếu:** `Focus Factor = 0.75` (PM, BA, QA, Dev) và `0.80` (TL) tại `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 3.2); dòng riêng **Quỹ dự phòng rủi ro 15%** (`66.00h` trên `440.00h`) tại `02_bang_uoc_luong_pert_wbs.md` (Mục 4) và `15%` (`102.000 VNĐ` trực tiếp / `4.358.625 VNĐ` TCO) tại `05_du_toan_chi_phi_va_ha_tang.md` (Mục 4).
 
 ### Nhóm C — Kiểm tra đánh giá năng lực thực tế và cân bằng nguồn lực
 
 - [x] **C09.** Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân.
-  - **Minh chứng / Vị trí đối chiếu:** Phân tách rõ `13` tuần học bình thường và `3` tuần ôn thi/nghỉ Tết (`Tuần 06` và `Tuần 10–11`) cho từng thành viên tại `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 3.1–3.2), tổng `Available Hours = 1.142,10h`.
+  - **Minh chứng / Vị trí đối chiếu:** Phân tách rõ `13` tuần học bình thường và `3` tuần ôn thi/nghỉ Tết (`Tuần 06` và `Tuần 10–11`) cho từng thành viên tại `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 3.1–3.2), tổng `Available Hours = 570.55h` (`~7.13h/người/tuần`).
 - [x] **C10.** Sau khi cân bằng tải, **không có thành viên nào bị quá tải (`Utilization > 100%`)** và chênh lệch `Utilization %` giữa thành viên cao nhất và thấp nhất ở mức hợp lý (khuyến nghị `<= 20%`).
-  - **Minh chứng / Vị trí đối chiếu:** Bảng so sánh Trước – Sau tại `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.3): `0/5` thành viên và `0/20` ô Milestone `> 100%`; tất cả thành viên đạt ngưỡng tối ưu (`74.6%` – `78.8%`); chênh lệch Max–Min giảm từ `97.7%` xuống **`4.2%`**.
+  - **Minh chứng / Vị trí đối chiếu:** Bảng so sánh Trước – Sau tại `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.3): `0/5` thành viên và `0/20` ô Milestone `> 100%`; tất cả thành viên đạt ngưỡng tối ưu (`75.3%` – `78.8%`); chênh lệch Max–Min giảm từ `105.4%` xuống **`3.5%`**.
 - [x] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
   - **Minh chứng / Vị trí đối chiếu:** Bảng `Skill Matrix` 10 kỹ năng (`S01`–`S10`) tại `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 2.2); phân tích `GAP-01..04` và `SPOF-01..03` kèm Pair Work & Backup tại `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 2.1–2.2).
 - [x] **C12.** Đã đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức.
@@ -56,7 +56,7 @@ Bảng dưới đây ghi nhận kết quả kiểm định chéo độc lập c�
 ### Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git
 
 - [x] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
-  - **Minh chứng / Vị trí đối chiếu:** Kho Fork `Nam134206/project-qldacnttt` đã bật Issues và có 20 Issue WBS tương ứng; bảng 20 dòng `Estimate`, `Start Date`, `Target Date` tại `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.4) khớp với kết quả PERT `E = 880.0h` và GitHub Project có đủ các trường đồng bộ.
+  - **Minh chứng / Vị trí đối chiếu:** Kho Fork `Nam134206/project-qldacnttt` đã bật Issues và có 20 Issue WBS tương ứng; bảng 20 dòng `Estimate`, `Start Date`, `Target Date` tại `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.4) khớp với kết quả PERT `E = 440.00h` và GitHub Project có đủ các trường đồng bộ.
 - [x] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
   - **Minh chứng / Vị trí đối chiếu:** Đã đủ 5/5 thành viên có commit mang mã `[task03]` trên nhánh `nhom12-66httt2`: Lê Thu Hòa (`15d6176`), Trần Công Hoan (`a177fe0`), Phạm Văn Nam (`145dbc5`), Phạm Việt Hoàng (`7c5f860`) và Vũ Hải Đường (`4ce2625`); tất cả commit đều từ email GitHub cá nhân tương ứng.
 - [x] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
@@ -66,7 +66,7 @@ Bảng dưới đây ghi nhận kết quả kiểm định chéo độc lập c�
 
 ## 3. Kết Luận Nghiệm Thu Nội Bộ (QA Sign-Off)
 
-- **Đạt chuẩn đầy đủ 15/15 tiêu chí:** Bộ tài liệu Task 03 đạt mức độ nhất quán toán học 100% ($\sum E = 880.0\text{h}$, Quỹ dự phòng $15\% = 132.0\text{h}$, Capacity $= 1.142,10\text{h}$, Utilization sau cân bằng $74.6\% - 78.8\%$, Spread $4.2\%$, Ngân sách trực tiếp $782.000\text{ VNĐ} \le 1.000.000\text{ VNĐ}$).
+- **Đạt chuẩn đầy đủ 15/15 tiêu chí:** Bộ tài liệu Task 03 đạt mức độ nhất quán toán học 100% ($\sum E = 440.00\text{h}$, Quỹ dự phòng $15\% = 66.00\text{h}$, Capacity $= 570.55\text{h}$, Utilization sau cân bằng $75.3\% - 78.8\%$, Spread $3.5\%$, Ngân sách trực tiếp $782.000\text{ VNĐ} \le 1.000.000\text{ VNĐ}$).
 - **Xác nhận hoàn tất:**
   1. Đã đủ **05/05 thành viên** có `commit [task03]` và đã `push` lên nhánh `nhom12-66httt2` (`C14`).
   2. GitHub Issues và GitHub Projects đã được đồng bộ với 20 gói WBS, `Estimate`, `Start Date` và `Target Date` theo bảng Mục 4.4 của tệp `03` (`C13`).

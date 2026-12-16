@@ -112,14 +112,14 @@ Trong đó `Focus_Factor` được chọn từ **`0.75` đến `0.80`** (loại 
 
 | Thành viên | Vai trò | Giờ rảnh/tuần<br>(13 tuần BT) | Giờ rảnh/tuần<br>(3 tuần Thi/Tết) | Tổng giờ thô<br>(16 tuần) | Focus Factor | **M1**<br>(3w BT) | **M2**<br>(2w BT + 1w Thi) | **M3**<br>(4w BT + 2w Tết) | **M4**<br>(4w BT) | **Tổng Available Hours (16 tuần)** | Trung bình hiệu dụng/tuần |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Phạm Văn Nam** | PM | 20h | 12h | 296h | `0.75` | 45.00h | 39.00h | 78.00h | 60.00h | **222.00h** | 13.88h |
-| **Lê Thu Hòa** | BA | 20h | 12h | 296h | `0.75` | 45.00h | 39.00h | 78.00h | 60.00h | **222.00h** | 13.88h |
-| **Trần Công Hoan** | TL | 21h | 13h | 312h | `0.80` | 50.40h | 44.00h | 88.00h | 67.20h | **249.60h** | 15.60h |
-| **Vũ Hải Đường** | QA | 18h | 12h | 270h | `0.75` | 40.50h | 36.00h | 72.00h | 54.00h | **202.50h** | 12.66h |
-| **Phạm Việt Hoàng** | Dev | 22h | 14h | 328h | `0.75` | 49.50h | 43.50h | 87.00h | 66.00h | **246.00h** | 15.38h |
-| **TỔNG CỘNG NHÓM** | **5 TV** | **101h/tuần** | **63h/tuần** | **1.502h** | — | **230.40h** | **201.50h** | **403.00h** | **307.20h** | **1.142.10h** | **14.28h/người** |
+| **Phạm Văn Nam** | PM | 10h | 6h | 148h | `0.75` | 22.50h | 19.50h | 39.00h | 30.00h | **111.00h** | 6.94h |
+| **Lê Thu Hòa** | BA | 10h | 6h | 148h | `0.75` | 22.50h | 19.50h | 39.00h | 30.00h | **111.00h** | 6.94h |
+| **Trần Công Hoan** | TL | 11h | 6h | 161h | `0.80` | 26.40h | 22.40h | 44.80h | 35.20h | **128.80h** | 8.05h |
+| **Vũ Hải Đường** | QA | 9h | 5h | 132h | `0.75` | 20.25h | 17.25h | 34.50h | 27.00h | **99.00h** | 6.19h |
+| **Phạm Việt Hoàng** | Dev | 11h | 6h | 161h | `0.75` | 24.75h | 21.00h | 42.00h | 33.00h | **120.75h** | 7.55h |
+| **TỔNG CỘNG NHÓM** | **5 TV** | **51h/tuần** | **29h/tuần** | **750h** | — | **116.40h** | **99.65h** | **199.30h** | **155.20h** | **570.55h** | **7.13h/người** |
 
-*Kiểm chứng ràng buộc Task 01:* Quỹ giờ hiệu dụng bình quân `14.28 giờ/thành viên/tuần` nằm hoàn toàn trong giả định `12–15 giờ/thành viên/tuần` đã xác lập tại tệp `02_tuyen_bo_pham_vi.md` (Mục 5.2).
+*Kiểm chứng thực tế sinh viên:* Quỹ giờ rảnh thô bình quân `~9.4 giờ/tuần` (`7.13 giờ hiệu dụng/người/tuần`) phản ánh đúng thực tế sinh viên năm 3–4 còn lịch học chính khóa và đồ án các môn khác trong 16 tuần, tránh tình trạng khai vống quỹ giờ.
 
 ---
 

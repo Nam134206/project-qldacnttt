@@ -13,7 +13,7 @@
 ## 1. Trục 1 — Đánh Giá Cân Bằng Tải Nhân Lực Trước Điều Chỉnh (Capacity vs. Demand)
 
 ### 1.1. Công thức và ngưỡng đánh giá chuẩn
-Từ quỹ giờ khả dụng (`Available Hours`) tại `01_co_cau_va_nang_luc_nguon_luc.md` và tổng giờ công kỳ vọng PERT (`E = 880.0h`) tại `02_bang_uoc_luong_pert_wbs.md`, hệ số sử dụng nguồn lực được tính cho từng thành viên theo từng Milestone và toàn dự án:
+Từ quỹ giờ khả dụng (`Available Hours = 570.55h`) tại `01_co_cau_va_nang_luc_nguon_luc.md` và tổng giờ công kỳ vọng PERT (`E = 440.00h`) tại `02_bang_uoc_luong_pert_wbs.md`, hệ số sử dụng nguồn lực được tính cho từng thành viên theo từng Milestone và toàn dự án:
 
 $$\text{Utilization (\%)} = \frac{\text{Tổng giờ ước lượng } E \text{ được giao}}{\text{Available Hours}} \times 100\%$$
 
@@ -30,15 +30,15 @@ Nếu giữ nguyên phân công theo ma trận RACI gốc (`04_raci_va_kiem_soat
 
 | Thành viên | Vai trò | **M1** (Demand / Cap) | **M2** (Demand / Cap) | **M3** (Demand / Cap) | **M4** (Demand / Cap) | **Toàn dự án (16w)** | Trạng thái tổng thể |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Phạm Văn Nam** | PM | `28.0 / 45.0` (**62.2%**) | `4.0 / 39.0` (**10.3%**) | `0.0 / 78.0` (**0.0%**) | `29.0 / 60.0` (**48.3%**) | `61.0 / 222.0` (**27.5%**) | 🔵 **Dư tải nghiêm trọng** (`< 60%`) |
-| **Lê Thu Hòa** | BA | `30.0 / 45.0` (**66.7%**) | `50.0 / 39.0` (**128.2%**) | `38.0 / 78.0` (**48.7%**) | `35.0 / 60.0` (**58.3%**) | `153.0 / 222.0` (**68.9%**) | 🟡 **Quá tải cục bộ tại M2 (`128.2%`)** |
-| **Trần Công Hoan** | TL | `27.0 / 50.4` (**53.6%**) | `61.0 / 44.0` (**138.6%**) | `130.0 / 88.0` (**147.7%**) | `28.0 / 67.2` (**41.7%**) | `246.0 / 249.6` (**98.6%**) | 🔴 **Cận biên toàn dự án & Quá tải M2, M3** |
-| **Vũ Hải Đường** | QA | `10.0 / 40.5` (**24.7%**) | `10.0 / 36.0` (**27.8%**) | `38.0 / 72.0` (**52.8%**) | `54.0 / 54.0` (**100.0%**) | `112.0 / 202.5` (**55.3%**) | 🔵 **Dư tải M1–M3, Cận biên tại M4** |
-| **Phạm Việt Hoàng** | Dev | `6.0 / 49.5` (**12.1%**) | `41.0 / 43.5` (**94.3%**) | `244.0 / 87.0` (**280.5%**) | `17.0 / 66.0` (**25.8%**) | `308.0 / 246.0` (**125.2%**) | 🔴 **Quá tải toàn dự án (`> 100%`) & Vỡ tải M3 (`280.5%`)** |
-| **Tổng / Chênh lệch** | — | `101.0 / 230.4` (`43.8%`) | `166.0 / 201.5` (`82.4%`) | `450.0 / 403.0` (`111.7%`) | `163.0 / 307.2` (`53.1%`) | `880.0 / 1142.1` (`77.1%`) | **Chênh lệch Max–Min: `97.7%` (Vỡ cân bằng)** |
+| **Phạm Văn Nam** | PM | `14.0 / 22.5` (**62.2%**) | `2.0 / 19.5` (**10.3%**) | `0.0 / 39.0` (**0.0%**) | `14.5 / 30.0` (**48.3%**) | `30.5 / 111.00` (**27.5%**) | 🔵 **Dư tải nghiêm trọng** (`< 60%`) |
+| **Lê Thu Hòa** | BA | `15.0 / 22.5` (**66.7%**) | `22.0 / 19.5` (**112.8%**) | `19.0 / 39.0` (**48.7%**) | `17.5 / 30.0` (**58.3%**) | `73.5 / 111.00` (**66.2%**) | 🟡 **Quá tải cục bộ tại M2 (`112.8%`)** |
+| **Trần Công Hoan** | TL | `13.5 / 26.4` (**51.1%**) | `27.0 / 22.4` (**120.5%**) | `65.0 / 44.8` (**145.1%**) | `14.0 / 35.2` (**39.8%**) | `119.5 / 128.80` (**92.8%**) | 🔴 **Cận biên toàn dự án & Quá tải M2, M3** |
+| **Vũ Hải Đường** | QA | `5.0 / 20.25` (**24.7%**) | `5.0 / 17.25` (**29.0%**) | `19.0 / 34.5` (**55.1%**) | `27.0 / 27.0` (**100.0%**) | `56.0 / 99.00` (**56.6%**) | 🔵 **Dư tải M1–M3, Cận biên tại M4** |
+| **Phạm Việt Hoàng** | Dev | `3.0 / 24.75` (**12.1%**) | `17.0 / 21.0` (**81.0%**) | `122.5 / 42.0` (**291.7%**) | `18.0 / 33.0` (**54.5%**) | `160.5 / 120.75` (**132.9%**) | 🔴 **Quá tải toàn dự án (`> 100%`) & Vỡ tải M3 (`291.7%`)** |
+| **Tổng / Chênh lệch** | — | `50.5 / 116.4` (`43.4%`) | `73.0 / 99.65` (`73.3%`) | `225.5 / 199.3` (`113.1%`) | `91.0 / 155.2` (`58.6%`) | `440.0 / 570.55` (`77.1%`) | **Chênh lệch Max–Min: `105.4%` (Vỡ cân bằng)** |
 
 > **Chẩn đoán nguyên nhân gốc (Root Cause Analysis):**
-> 1. **Tắc nghẽn tại Milestone M3 (`111.7%` cả nhóm):** Tổng nhu cầu của `1.3` và `1.4` dồn vào `6` tuần M3 (trong đó có `2` tuần nghỉ Tết Nguyên đán), khiến tổng cầu (`450h`) vượt tổng cung toàn nhóm (`403h`), đặc biệt đẩy **Dev Hoàng lên `280.5%`** và **TL Hoan lên `147.7%`**.
+> 1. **Tắc nghẽn tại Milestone M3 (`113.1%` cả nhóm):** Tổng nhu cầu của `1.3` và `1.4` dồn vào `6` tuần M3 (trong đó có `2` tuần nghỉ Tết Nguyên đán), khiến tổng cầu (`225.5h`) vượt tổng cung toàn nhóm (`199.3h`), đặc biệt đẩy **Dev Hoàng lên `291.7%`** và **TL Hoan lên `145.1%`**.
 > 2. **Bất đối xứng vai trò:** PM, BA và QA có nhiều giờ nhàn rỗi ở M2–M3 nhưng chưa được giao trực tiếp tham gia làm sạch dữ liệu (`1.3.1`), viết test API/UI (`1.3.5`, `1.4.x`) và soạn khung tài liệu NCKH sớm.
 
 ---
@@ -127,14 +127,14 @@ Nhằm triệt tiêu toàn bộ điểm quá tải (`> 100%`) và kéo mức s�
 
 | Thành viên | Available Hours | **Trước: Giờ giao (h)** | **Trước: Utilization (%)** | **Sau: Giờ giao (h)** | **Sau: M1 (%)** | **Sau: M2 (%)** | **Sau: M3 (%)** | **Sau: M4 (%)** | **Sau: Utilization (%)** | Trạng thái sau điều chỉnh |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Phạm Văn Nam (PM)** | 222.0 | 61.0 | **27.5%** *(Dư tải)* | **173.0** | 86.7% | 79.5% | 87.2% | 58.3% | **77.9%** | ✅ **Tối ưu (`60%–85%`)** |
-| **Lê Thu Hòa (BA)** | 222.0 | 153.0 | **68.9%** *(Quá tải M2)* | **175.0** | 75.6% | 89.7% | 88.5% | 61.7% | **78.8%** | ✅ **Tối ưu (`60%–85%`)** |
-| **Trần Công Hoan (TL)** | 249.6 | 246.0 | **98.6%** *(Quá tải M2–M3)* | **194.0** | 65.5% | 84.1% | 92.0% | 64.0% | **77.7%** | ✅ **Tối ưu (`60%–85%`)** |
-| **Vũ Hải Đường (QA)** | 202.5 | 112.0 | **55.3%** *(Dư tải)* | **151.0** | 34.6% | 77.8% | 93.1% | 77.8% | **74.6%** | ✅ **Tối ưu (`60%–85%`)** |
-| **Phạm Việt Hoàng (Dev)** | 246.0 | 308.0 | **125.2%** *(Quá tải nặng)* | **187.0** | 22.2% | 85.1% | 94.3% | 86.4% | **76.0%** | ✅ **Tối ưu (`60%–85%`)** |
-| **Toàn nhóm / Chênh lệch** | **1.142.1** | **880.0** | **Spread: `97.7%`** | **880.0** | `57.3%` | `83.4%` | `91.1%` | `69.7%` | **TB: `77.1%` \| Spread: `4.2%`** | ✅ **0/5 thành viên & 0/20 ô Milestone > 100%** |
+| **Phạm Văn Nam (PM)** | 111.00 | 30.5 | **27.5%** *(Dư tải)* | **86.5** | 77.8% | 79.5% | 87.2% | 65.0% | **77.9%** | ✅ **Tối ưu (`60%–85%`)** |
+| **Lê Thu Hòa (BA)** | 111.00 | 73.5 | **66.2%** *(Quá tải M2)* | **87.5** | 75.6% | 89.7% | 88.5% | 61.7% | **78.8%** | ✅ **Tối ưu (`60%–85%`)** |
+| **Trần Công Hoan (TL)** | 128.80 | 119.5 | **92.8%** *(Quá tải M2–M3)* | **97.0** | 62.5% | 84.8% | 91.5% | 58.2% | **75.3%** | ✅ **Tối ưu (`60%–85%`)** |
+| **Vũ Hải Đường (QA)** | 99.00 | 56.0 | **56.6%** *(Dư tải)* | **75.5** | 34.6% | 78.3% | 92.8% | 85.2% | **76.3%** | ✅ **Tối ưu (`60%–85%`)** |
+| **Phạm Việt Hoàng (Dev)** | 120.75 | 160.5 | **132.9%** *(Quá tải nặng)* | **93.5** | 22.2% | 85.7% | 94.0% | 92.4% | **77.4%** | ✅ **Tối ưu (`60%–85%`)** |
+| **Toàn nhóm / Chênh lệch** | **570.55** | **440.0** | **Spread: `105.4%`** | **440.0** | `54.6%` | `83.8%` | `90.8%` | `72.2%` | **TB: `77.1%` \| Spread: `3.5%`** | ✅ **0/5 thành viên & 0/20 ô Milestone > 100%** |
 
-*Đánh giá kết quả cân bằng tải:* Chênh lệch `Utilization %` giữa thành viên cao nhất (`78.8%`) và thấp nhất (`74.6%`) chỉ còn **`4.2%`** (giảm mạnh từ `97.7%`, đạt xuất sắc khuyến nghị `<= 20%` của Checklist `C10`). Toàn bộ 5 thành viên đều nằm ở trạng thái **Tối ưu (`74.6%–78.8%`)**, còn dư bình quân `22.9%` (`262.1h` toàn nhóm) để sẵn sàng hấp thụ Quỹ dự phòng `132.0h` nếu rủi ro xảy ra.
+*Đánh giá kết quả cân bằng tải:* Chênh lệch `Utilization %` giữa thành viên cao nhất (`78.8%`) và thấp nhất (`75.3%`) chỉ còn **`3.5%`** (giảm mạnh từ `105.4%`, đạt xuất sắc khuyến nghị `<= 20%` của Checklist `C10`). Toàn bộ 5 thành viên đều nằm ở trạng thái **Tối ưu (`75.3%–78.8%`)**, còn dư bình quân `22.9%` (`130.55h` toàn nhóm) để sẵn sàng hấp thụ Quỹ dự phòng `66.0h` nếu rủi ro xảy ra.
 
 ---
 
@@ -144,26 +144,26 @@ Nhằm triệt tiêu toàn bộ điểm quá tải (`> 100%`) và kéo mức s�
 
 | `#Issue` | Mã WBS | Tiêu đề Issue trên GitHub Projects | Milestone | `Assignees` (Chính + Backup) | `Start Date` | `Target Date` | `Estimate` (`E` PERT) |
 | :---: | :---: | :--- | :---: | :--- | :---: | :---: | :---: |
-| `#01` | `1.1.1` | `[WBS 1.1.1] Lập Project Charter, mục tiêu SMART & Stakeholder` | `M1` | Nam (PM), Hòa (BA) | `01/12/2026` | `06/12/2026` | **22h** |
-| `#02` | `1.1.2` | `[WBS 1.1.2] Khảo sát nhu cầu sinh viên & Literature Review` | `M1` | Hòa (BA), Hoan (TL), Nam (PM) | `02/12/2026` | `19/12/2026` | **43h** |
-| `#03` | `1.1.3` | `[WBS 1.1.3] Xác định phạm vi, WBS 3 cấp, RACI & Change Control` | `M1` | Nam (PM), Hòa (BA), Hoan (TL), Đường (QA), Hoàng (Dev) | `05/12/2026` | `14/12/2026` | **36h** |
-| `#04` | `1.2.1` | `[WBS 1.2.1] Thu thập yêu cầu & Xây dựng đặc tả SRS` | `M2` | Hòa (BA), Nam (PM), Đường (QA) | `15/12/2026` | `03/01/2027` | **39h** |
-| `#05` | `1.2.2` | `[WBS 1.2.2] Thiết kế kiến trúc AI Agent/RAG & Tech Stack` | `M2` | Hoan (TL), Hoàng (Dev) | `16/12/2026` | `05/01/2027` | **43h** |
-| `#06` | `1.2.3` | `[WBS 1.2.3] Thiết kế CSDL PostgreSQL, pgvector & JSON Schema` | `M2` | Hoan (TL), Hoàng (Dev) | `28/12/2026` | `09/01/2027` | **33h** |
-| `#07` | `1.2.4` | `[WBS 1.2.4] Thiết kế giao diện UI/UX Wireframe & Prototype` | `M2` | Hòa (BA), Nam (PM), Đường (QA) | `28/12/2026` | `10/01/2027` | **31h** |
-| `#08` | `1.3.1` | `[WBS 1.3.1] Thu thập, làm sạch >= 1.000 JD & Skill Taxonomy` | `M3` | Nam (PM), Đường (QA), Hòa (BA), Hoàng (Dev) | `29/12/2026` | `18/01/2027` | **58h** |
-| `#09` | `1.3.2` | `[WBS 1.3.2] Phát triển Pipeline CV Parser & Skill Gap Analyzer` | `M3` | Hoan (TL), Hoàng (Dev), Hòa (BA) | `11/01/2027` | `31/01/2027` | **49h** |
-| `#10` | `1.3.3` | `[WBS 1.3.3] Phát triển Engine Semantic Job Matching & Reranking` | `M3` | Hoan (TL), Hoàng (Dev), Đường (QA) | `19/01/2027` | `08/02/2027` | **61h** |
-| `#11` | `1.3.4` | `[WBS 1.3.4] Phát triển AI Career Advisor Agent (RAG & Tools)` | `M3` | Hoan (TL), Hoàng (Dev), Hòa (BA) | `25/01/2027` | `20/02/2027` | **70h** |
-| `#12` | `1.3.5` | `[WBS 1.3.5] Phát triển FastAPI Backend, JWT Auth & Logging` | `M2–M3` | Hoàng (Dev), Nam (PM), Đường (QA) | `05/01/2027` | `14/02/2027` | **49h** |
-| `#13` | `1.4.1` | `[WBS 1.4.1] Xây dựng UI Hồ sơ, Tải lên CV & Báo cáo Skill Gap` | `M2–M3` | Hoàng (Dev), Nam (PM), Hòa (BA) | `06/01/2027` | `14/02/2027` | **43h** |
-| `#14` | `1.4.2` | `[WBS 1.4.2] Xây dựng UI Chat AI Agent Streaming (SSE)` | `M3–M4` | Hoàng (Dev), Hòa (BA), Nam (PM) | `01/02/2027` | `25/02/2027` | **46h** |
-| `#15` | `1.4.3` | `[WBS 1.4.3] Xây dựng UI Tìm kiếm, Lọc & Giải thích Job` | `M3–M4` | Hoàng (Dev), Hòa (BA), Nam (PM) | `26/01/2027` | `25/02/2027` | **39h** |
-| `#16` | `1.4.4` | `[WBS 1.4.4] Tích hợp toàn trình FE-BE-AI, Docker & Deploy Demo` | `M3–M4` | Hoan (TL), Hoàng (Dev), Đường (QA) | `15/02/2027` | `27/02/2027` | **37h** |
-| `#17` | `1.5.1` | `[WBS 1.5.1] Lập Test Plan, >= 50 Test Cases & Kiểm thử/Fix bug` | `M3–M4` | Đường (QA), Hoàng (Dev), Nam (PM) | `02/02/2027` | `10/03/2027` | **54h** |
-| `#18` | `1.5.2` | `[WBS 1.5.2] Thực nghiệm đánh giá AI (P@5, MRR) & Khảo sát UAT` | `M4` | Đường (QA), Hòa (BA), Hoan (TL), Nam (PM) | `28/02/2027` | `15/03/2027` | **46h** |
-| `#19` | `1.5.3` | `[WBS 1.5.3] Biên soạn Báo cáo NCKH, User Guide & Slide bảo vệ` | `M3–M4` | Nam (PM), Hòa (BA), Hoan (TL), Đường (QA), Hoàng (Dev) | `10/02/2027` | `24/03/2027` | **57h** |
-| `#20` | `1.5.4` | `[WBS 1.5.4] Nghiệm thu nội bộ, Rà soát GitHub & Bàn giao` | `M4` | Nam (PM), Đường (QA), Hòa (BA), Hoan (TL), Hoàng (Dev) | `22/03/2027` | `28/03/2027` | **24h** |
+| `#42` | `1.1.1` | `[WBS-1.1.1] Lập Project Charter, mục tiêu SMART & Stakeholder` | `GĐ1` | Nam (PM), Hòa (BA) | `01/12/2026` | `06/12/2026` | **11.0h** |
+| `#37` | `1.1.2` | `[WBS-1.1.2] Khảo sát nhu cầu sinh viên & Literature Review` | `GĐ1` | Hòa (BA), Hoan (TL), Nam (PM) | `02/12/2026` | `19/12/2026` | **21.5h** |
+| `#43` | `1.1.3` | `[WBS-1.1.3] Xác định phạm vi, WBS 3 cấp, RACI & Change Control` | `GĐ1` | Nam (PM), Hòa (BA), Hoan (TL), Đường (QA), Hoàng (Dev) | `05/12/2026` | `14/12/2026` | **18.0h** |
+| `#38` | `1.2.1` | `[WBS-1.2.1] Thu thập yêu cầu & Xây dựng đặc tả SRS` | `GĐ2` | Hòa (BA), Nam (PM), Đường (QA) | `15/12/2026` | `03/01/2027` | **19.5h** |
+| `#30` | `1.2.2` | `[WBS-1.2.2] Thiết kế kiến trúc AI Agent/RAG & Tech Stack` | `GĐ2` | Hoan (TL), Hoàng (Dev) | `16/12/2026` | `05/01/2027` | **21.5h** |
+| `#31` | `1.2.3` | `[WBS-1.2.3] Thiết kế CSDL PostgreSQL, pgvector & JSON Schema` | `GĐ2` | Hoan (TL), Hoàng (Dev) | `28/12/2026` | `09/01/2027` | **16.5h** |
+| `#39` | `1.2.4` | `[WBS-1.2.4] Thiết kế giao diện UI/UX Wireframe & Prototype` | `GĐ2` | Hòa (BA), Nam (PM), Đường (QA) | `28/12/2026` | `10/01/2027` | **15.5h** |
+| `#32` | `1.3.1` | `[WBS-1.3.1] Thu thập, làm sạch >= 1.000 JD & Skill Taxonomy` | `GĐ3` | Nam (PM), Đường (QA), Hòa (BA), Hoàng (Dev) | `29/12/2026` | `18/01/2027` | **29.0h** |
+| `#33` | `1.3.2` | `[WBS-1.3.2] Phát triển Pipeline CV Parser & Skill Gap Analyzer` | `GĐ3` | Hoan (TL), Hoàng (Dev), Hòa (BA) | `11/01/2027` | `31/01/2027` | **24.5h** |
+| `#34` | `1.3.3` | `[WBS-1.3.3] Phát triển Engine Semantic Job Matching & Reranking` | `GĐ3` | Hoan (TL), Hoàng (Dev), Đường (QA) | `19/01/2027` | `08/02/2027` | **30.5h** |
+| `#35` | `1.3.4` | `[WBS-1.3.4] Phát triển AI Career Advisor Agent (RAG & Tools)` | `GĐ3` | Hoan (TL), Hoàng (Dev), Hòa (BA) | `25/01/2027` | `20/02/2027` | **35.0h** |
+| `#46` | `1.3.5` | `[WBS-1.3.5] Phát triển FastAPI Backend, JWT Auth & Logging` | `GĐ3` | Hoàng (Dev), Nam (PM), Đường (QA) | `05/01/2027` | `14/02/2027` | **24.5h** |
+| `#48` | `1.4.1` | `[WBS-1.4.1] Xây dựng UI Hồ sơ, Tải lên CV & Báo cáo Skill Gap` | `GĐ4` | Hoàng (Dev), Nam (PM), Hòa (BA) | `06/01/2027` | `14/02/2027` | **21.5h** |
+| `#50` | `1.4.2` | `[WBS-1.4.2] Xây dựng UI Chat AI Agent Streaming (SSE)` | `GĐ4` | Hoàng (Dev), Hòa (BA), Nam (PM) | `01/02/2027` | `25/02/2027` | **23.0h** |
+| `#51` | `1.4.3` | `[WBS-1.4.3] Xây dựng UI Tìm kiếm, Lọc & Giải thích Job` | `GĐ4` | Hoàng (Dev), Hòa (BA), Nam (PM) | `26/01/2027` | `25/02/2027` | **19.5h** |
+| `#36` | `1.4.4` | `[WBS-1.4.4] Tích hợp toàn trình FE-BE-AI, Docker & Deploy Demo` | `GĐ4` | Hoan (TL), Hoàng (Dev), Đường (QA) | `15/02/2027` | `27/02/2027` | **18.5h** |
+| `#47` | `1.5.1` | `[WBS-1.5.1] Lập Test Plan, >= 50 Test Cases & Kiểm thử/Fix bug` | `GĐ5` | Đường (QA), Hoàng (Dev), Nam (PM) | `02/02/2027` | `10/03/2027` | **27.0h** |
+| `#49` | `1.5.2` | `[WBS-1.5.2] Thực nghiệm đánh giá AI (P@5, MRR) & Khảo sát UAT` | `GĐ5` | Đường (QA), Hòa (BA), Hoan (TL), Nam (PM) | `28/02/2027` | `15/03/2027` | **23.0h** |
+| `#44` | `1.5.3` | `[WBS-1.5.3] Biên soạn Báo cáo NCKH, User Guide & Slide bảo vệ` | `GĐ5` | Nam (PM), Hòa (BA), Hoan (TL), Đường (QA), Hoàng (Dev) | `10/02/2027` | `24/03/2027` | **28.5h** |
+| `#45` | `1.5.4` | `[WBS-1.5.4] Nghiệm thu nội bộ, Rà soát GitHub & Bàn giao` | `GĐ5` | Nam (PM), Đường (QA), Hòa (BA), Hoan (TL), Hoàng (Dev) | `22/03/2027` | `28/03/2027` | **12.0h** |
 
 ---
 
