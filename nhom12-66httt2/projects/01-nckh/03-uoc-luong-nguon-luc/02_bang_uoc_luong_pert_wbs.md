@@ -132,6 +132,13 @@ Từ tổng nỗ lực kỳ vọng cơ sở $E_{\text{tổng}} = 880.00\text{ gi
 | **`95.45%`** | $E_{\text{tổng}} \pm 2\sigma_{\text{tổng}}$ | **`[842.00, 918.00]`** | Dư `224.10h` (`80.4%` capacity) | **Đạt — An toàn cao** |
 | **`99.73%`** | $E_{\text{tổng}} \pm 3\sigma_{\text{tổng}}$ | **`[823.00, 937.00]`** | Dư `205.10h` (`82.0%` capacity) | **Đạt** *(kể cả cộng thêm 15% dự phòng `132.0h` = `1.069,00h` vẫn `< 1.142,10h`)* |
 
+### 5.2. Phân tích đường găng (Critical Path) và chỉ số $Z$-score
+- **Chuỗi đường găng (14 gói phụ thuộc nối tiếp):** `1.1.1 → 1.1.2 → 1.2.1 → 1.2.2 → 1.2.3 → 1.3.1 → 1.3.3 → 1.3.4 → 1.4.2 → 1.4.4 → 1.5.1 → 1.5.2 → 1.5.3 → 1.5.4`.
+- **Tổng nỗ lực kỳ vọng đường găng:** $E_{CP} = 633.00\text{ giờ}$ | **Độ lệch chuẩn đường găng:** $\sigma_{CP} = \sqrt{277} = 16.64\text{ giờ}$.
+- **Chỉ số chuẩn hóa $Z$-score:**
+  - Trên đường găng (với ngưỡng kế hoạch gồm 15% dự phòng $T_{CP} = 727.95\text{ giờ}$): $Z_{CP} = \dfrac{727.95 - 633.00}{16.64} = 5.70 \Rightarrow P(X \le T_{CP}) > 99.9\%$.
+  - Toàn dự án (với quỹ giờ kế hoạch $T = 1.012,00\text{ giờ}$): $Z = \dfrac{1.012,00 - 880,00}{19.00} = 6.95 \Rightarrow P(X \le T) > 99.9\%$.
+
 ---
 
 ## 6. Danh Sách Các Gói Rủi Ro Cao (`sigma >= 5.0h`) Và Biện Pháp Giảm Thiểu
