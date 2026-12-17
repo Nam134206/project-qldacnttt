@@ -76,7 +76,7 @@ Tài liệu này định lượng chi tiết **03 nhóm nguồn lực phi nhân 
 
 Theo yêu cầu Phần 1.1 (Mục 4) của Task 03, dự toán được lập tách bạch làm **02 lớp**:
 1. **Lớp A — Chi phí trực tiếp thực chi (Out-of-Pocket Budget):** Tiền mặt nhóm sinh viên thực sự chi trả trong 16 tuần (bắt buộc `<= 1.000.000 VNĐ`).
-2. **Lớp B — Chi phí nhân công quy đổi giả định (Shadow Labor Cost):** Quy đổi `440.00` giờ công PERT theo đơn giá tham khảo **Fresher IT Việt Nam (`55.000 – 75.000 VNĐ/giờ`)** để thực hành lập dự toán TCO (Total Cost of Ownership) chuẩn CNTT.
+2. **Lớp B — Chi phí nhân công quy đổi giả định (Shadow Labor Cost):** Quy đổi `880.00` giờ công PERT cơ sở theo đơn giá tham khảo **Fresher IT Việt Nam (`55.000 – 75.000 VNĐ/giờ`)** để thực hành lập dự toán TCO (Total Cost of Ownership) chuẩn CNTT.
 
 ### 4.1. Lớp A: Dự toán Chi phí trực tiếp thực chi (VNĐ)
 
@@ -96,16 +96,16 @@ Theo yêu cầu Phần 1.1 (Mục 4) của Task 03, dự toán được lập t�
 
 | Thành viên | Vai trò | Số giờ phân bổ sau cân bằng tải (h) | Đơn giá quy đổi Fresher (VNĐ/giờ) | Thành tiền cơ sở (VNĐ) |
 | :--- | :---: | :---: | :---: | :---: |
-| **Phạm Văn Nam** | PM | 86.5 | 65.000 | 5.622.500 |
-| **Lê Thu Hòa** | BA | 87.5 | 60.000 | 5.250.000 |
-| **Trần Công Hoan** | TL | 97.0 | 75.000 | 7.275.000 |
-| **Vũ Hải Đường** | QA | 75.5 | 55.000 | 4.152.500 |
-| **Phạm Việt Hoàng** | Dev | 93.5 | 65.000 | 6.077.500 |
-| **Cộng chi phí nhân công cơ sở** | **5 TV** | **440.0** | *Bình quân ~64.494đ/h* | **28.377.500** |
+| **Phạm Văn Nam** | PM | 173.0 | 65.000 | 11.245.000 |
+| **Lê Thu Hòa** | BA | 175.0 | 60.000 | 10.500.000 |
+| **Trần Công Hoan** | TL | 194.0 | 75.000 | 14.550.000 |
+| **Vũ Hải Đường** | QA | 151.0 | 55.000 | 8.305.000 |
+| **Phạm Việt Hoàng** | Dev | 187.0 | 65.000 | 12.155.000 |
+| **Cộng chi phí nhân công cơ sở** | **5 TV** | **880.0** | *Bình quân ~64.494đ/h* | **56.755.000** |
 | **Cộng chi phí trực tiếp cơ sở (Lớp A)** | — | — | — | **680.000** |
-| **Tổng chi phí cơ sở toàn dự án (Base Cost)** | — | — | — | **29.057.500** |
-| **Quỹ dự phòng rủi ro toàn dự án (15% Contingency Reserve)** | — | *Tương đương `66.0h` dự phòng* | `29.057.500 × 15%` | **4.358.625** |
-| **TỔNG DỰ TOÁN QUY ĐỔI TOÀN DỰ ÁN (TCO)** | — | **506.0 giờ** | — | **33.416.125 VNĐ** |
+| **Tổng chi phí cơ sở toàn dự án (Base Cost)** | — | — | — | **57.435.000** |
+| **Quỹ dự phòng rủi ro toàn dự án (15% Contingency Reserve)** | — | *Tương đương `132.0h` dự phòng* | `57.435.000 × 15%` | **8.615.250** |
+| **TỔNG DỰ TOÁN QUY ĐỔI TOÀN DỰ ÁN (TCO)** | — | **1.012.0 giờ** | — | **66.050.250 VNĐ** |
 
 ### 4.3. Phương án thay thế tối ưu chi phí (Zero-Cost Tech Fallback Plan)
 
