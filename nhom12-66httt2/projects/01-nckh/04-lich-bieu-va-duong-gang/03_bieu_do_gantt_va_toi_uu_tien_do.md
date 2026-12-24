@@ -125,3 +125,47 @@ flowchart LR
 | **Crashing** | `1.3.4` (`#35`): Bổ sung `PM` + `BA` viết sẵn 30 kịch bản eval/prompt test và `Dev` ghép cặp wrapper tool (`+3.5h/w`) + thêm `1.5.2` huy động thêm `PM` điều phối mời UAT sớm | **-4 ngày** (`-2d` ở `1.3.4`, `-2d` ở `1.5.2`) | Tăng tải hỗ trợ của PM (`77.9% → 81.5%`) & BA (`78.8% → 82.0%`), **0đ chi phí phát sinh**, vẫn **`< 100%` Capacity**. | Cần ~`1h` họp thống nhất format prompt & kịch bản test trước khi tách việc. | **Chọn kết hợp (ưu tiên 2)** |
 
 - **Kết quả sau nén kết hợp:** Tổng thời lượng rút về **`115 ngày` (trong tình huống trễ 7 ngày)** và tạo **đệm an toàn `10 ngày` (`D_CP = 108 ngày`)** ở kế hoạch cơ sở → **$Z = \dfrac{118 - 108}{5.77} = +1.73 \Rightarrow P(X \le 118) = \mathbf{95.8\%}$** (đạt mức tin cậy khuyến nghị `>= 95%`!).
+
+## 3. Bảng Schedule Baseline Chốt Cuối Cùng (Đồng Bộ GitHub Projects Roadmap)
+
+*(Cột `Start Date` và `Target Date` bám sát CPM `118 ngày` và khớp hoàn toàn với 5 Milestones `GĐ1`–`GĐ5` trên `Nam134206/project-qldacnttt`.)*
+
+| Mã WBS | `#Issue` | Start Date | Target Date | Duration (`D`) | Nhãn `critical-path` | Milestone (Due date) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1.1.1** | `#42` | `2026-12-01` | `2026-12-06` | `6d` | **`critical-path`** | `GĐ1` (`2026-12-20`) |
+| **1.1.2** | `#37` | `2026-12-07` | `2026-12-22` | `16d` | — | `GĐ1` (`2026-12-22`) |
+| **1.1.3** | `#43` | `2026-12-07` | `2026-12-16` | `10d` | **`critical-path`** | `GĐ1` (`2026-12-22`) |
+| **1.2.1** | `#38` | `2026-12-17` | `2027-01-04` | `19d` | **`critical-path`** | `GĐ2` (`2027-01-06`) |
+| **1.2.2** | `#30` | `2026-12-21` | `2027-01-04` | `15d` | **`critical-path`** | `GĐ2` (`2027-01-06`) |
+| **1.2.3** | `#31` | `2026-12-26` | `2027-01-05` | `11d` | **`critical-path`** | `GĐ2` (`2027-01-06`) |
+| **1.2.4** | `#39` | `2026-12-25` | `2027-01-06` | `13d` | — | `GĐ2` (`2027-01-06`) |
+| **1.3.1** | `#32` | `2026-12-29` | `2027-01-15` | `18d` | **`critical-path`** | `GĐ3` (`2027-02-13`) |
+| **1.3.2** | `#33` | `2027-01-06` | `2027-01-22` | `17d` | **`critical-path`** | `GĐ3` (`2027-02-13`) |
+| **1.3.3** | `#34` | `2027-01-06` | `2027-01-24` | `19d` | — | `GĐ3` (`2027-02-13`) |
+| **1.3.4** | `#35` | `2027-01-23` | `2027-02-13` | `22d` | **`critical-path`** | `GĐ3` (`2027-02-13`) |
+| **1.3.5** | `#46` | `2026-12-30` | `2027-01-18` | `20d` | — | `GĐ3` (`2027-02-13`) |
+| **1.4.1** | `#48` | `2027-01-07` | `2027-01-24` | `18d` | — | `GĐ4` (`2027-03-01`) |
+| **1.4.2** | `#50` | `2027-01-30` | `2027-02-17` | `19d` | **`critical-path`** | `GĐ4` (`2027-03-01`) |
+| **1.4.3** | `#51` | `2027-01-13` | `2027-01-29` | `17d` | — | `GĐ4` (`2027-03-01`) |
+| **1.4.4** | `#36` | `2027-02-18` | `2027-03-01` | `12d` | **`critical-path`** | `GĐ4` (`2027-03-01`) |
+| **1.5.1** | `#47` | `2027-02-13` | `2027-03-05` | `21d` | — | `GĐ5` (`2027-03-28`) |
+| **1.5.2** | `#49` | `2027-03-02` | `2027-03-15` | `14d` | **`critical-path`** | `GĐ5` (`2027-03-28`) |
+| **1.5.3** | `#44` | `2027-03-06` | `2027-03-21` | `16d` | **`critical-path`** | `GĐ5` (`2027-03-28`) |
+| **1.5.4** | `#45` | `2027-03-22` | `2027-03-28` | `7d` | **`critical-path`** | `GĐ5` (`2027-03-28`) |
+
+## 4. Minh Chứng Ảnh GitHub Projects Roadmap
+
+![Roadmap Baseline](./images/roadmap_baseline.png)
+
+## 5. Rà Soát Kỹ Thuật & Ràng Buộc Capacity Khi Nén Tiến Độ (Dev Review)
+
+1. **Ràng buộc API Contract cho Fast Tracking (`1.4.2` ↔ `1.3.4`):**
+   - Để `1.4.2` (`#50` — UI Chat Streaming SSE) chạy gối đầu sớm hơn (`SS+4d` thay vì `SS+7d`), nhóm chốt cứng định dạng JSON event SSE (`token`, `tool_start`, `tool_end`, `job_card`, `done`) ngay tại gói `1.2.2` (`#30`) và dựng mock server tạm để hạn chế tối đa rework phía Frontend.
+2. **Kiểm tra ngược ràng buộc `Utilization %` từ Task 03 sau Crashing:**
+   - **Phạm Văn Nam (PM):** `77.9%` → `81.5%` *(vẫn thuộc vùng Tối ưu `60%–85%`, `< 100%`)*
+   - **Lê Thu Hòa (BA):** `78.8%` → `82.0%` *(vẫn thuộc vùng Tối ưu `60%–85%`, `< 100%`)*
+   - **Trần Công Hoan (TL):** `75.3%` → `75.3%` *(không tăng thêm tải)*
+   - **Phạm Việt Hoàng (Dev):** `77.4%` → `79.2%` *(ghép wrapper tool cùng TL, vẫn `< 85%`)*
+   - **Chi phí tiền mặt phát sinh:** `0 VNĐ` (giữ nguyên trần `782.000 VNĐ <= 1.000.000 VNĐ`).
+3. **Kiểm tra đường găng mới sau nén lịch:**
+   - Sau khi rút `1.3.4` + `1.4.2` + `1.5.2` + `1.5.3`, nhánh `1.5.1` (`TF = 9d`) giảm xuống còn `TF = 3d` và nhánh `1.3.3` (`TF = 8d`) giảm xuống `TF = 2d` — **không phát sinh đường găng mới**, vẫn đảm bảo an toàn tiến độ.
